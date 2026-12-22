@@ -22,7 +22,7 @@ SetInfoLevel( InfoCoreFreeSub, 1 );
 #! These subgroups are important since the action of <A>G</A> on the cosets of <A>H</A> is both transitive and faithful.
 #! Hence, this gives us a faithful transitive permutation representation of <A>G</A> with degree <A>n</A>, where <A>n</A> is the index of <A>H</A> in <A>G</A>.
 #!
-#! There are many articles studying faithful permutation representation of groups, such as <Cite Key="johnson_minimal_1971"/>, <Cite Key="easdown_minimal_1988"/>, <Cite Key="saunders_minimal_2014"/> and <Cite Key="easdown_minimal_2016"/>.
+#! There are many articles studying faithful permutation representations of groups, such as <Cite Key="johnson_minimal_1971"/>, <Cite Key="easdown_minimal_1988"/>, <Cite Key="saunders_minimal_2014"/> and <Cite Key="easdown_minimal_2016"/>.
 #! However the restriction on transitive actions is more recent and there are fewer studies like <Cite Key="FP20Tor"/>,<Cite Key="FP21Cor"/>,<Cite Key="FP21Hyper"/> and <Cite Key="FP22Loc"/>.
 #!
 #! During C.A. Piedade's PhD thesis, he studied many of these faithful transitive permutation representations of automorphism groups of abstract regular polytopes and hypertopes.
@@ -35,9 +35,9 @@ SetInfoLevel( InfoCoreFreeSub, 1 );
 #! with label $g$ if $g$ is a generator of <A>G</A> and $Hxg = Hy$. When $g$ is an involution, the two directed edges
 #! $(Hx, Hy)$ and $(Hy, Hx)$ are replaced by a single undirected edge $\{Hx, Hy\}$ with label $g$.
 #!
-#! In the &corefreesub; package, this can achieved by creating graphs as DOT files and using an adaptation of the visualization package developed by M. Delgado et al. <Cite Key="IntPic"/> <Cite Key="Automata"/>, which can be found on Chapter 4.
+#! In the &corefreesub; package, this can be achieved by creating graphs as DOT files and using an adaptation of the visualization package developed by M. Delgado et al. <Cite Key="IntPic"/> <Cite Key="Automata"/>, which can be found in Chapter 4.
 #!
-#! For calculating core-free subgroups of solvable groups, a function <A>CoreFreeConjugacyClassesSubgroupsOfSolvableGroup</A> was written based on the <A>FiniteSubgroupClassesBySeries</A> of <A>polycyclic</A> GAP package <Cite Key="Polycyclic"/>,
+#! For calculating core-free subgroups of solvable groups, a function <A>CoreFreeConjugacyClassesSubgroupsOfSolvableGroup</A> was written based on the <A>FiniteSubgroupClassesBySeries</A> of the <A>polycyclic</A> GAP package <Cite Key="Polycyclic"/>,
 #! under GNU General Public License v2 or above.
 #!
 #! This package was created using the GAP Package <A>PackageMaker</A> <Cite Key="PackageMaker"/>, with documentation done using <A>AutoDoc</A> <Cite Key="AutoDoc"/>.
@@ -48,7 +48,7 @@ SetInfoLevel( InfoCoreFreeSub, 1 );
 #! This should work for Windows, Ubuntu and MacOS.
 #! If you are using GAP.app on MacOS, the &corefreesub; folder should be copied into your user <F>Library/Preferences/GAP/pkg</F> folder.
 #!
-#! This package was tested with &GAP; version greater or equal to 4.11.
+#! This package was tested with &GAP; version greater than or equal to 4.11.
 #!
 #! Moreover, this package depends on the <A>polycyclic</A> GAP package <Cite Key="Polycyclic"/> to calculate core-free subgroups of solvable groups.
 #!
@@ -67,7 +67,7 @@ SetInfoLevel( InfoCoreFreeSub, 1 );
 #! Running list 1 . . .
 #! gap>
 #! @EndLogSession
-#! This tests will also produce two pictures that are supposed to be output and open in the user system.
+#! These tests will also produce two pictures that are supposed to be output and open in the user's system.
 #! If the tests run with no error but they do not output any of the graphs, then it may mean the user might not be able to
 #! use this functionality. If so, please report an issue on <URL Text="CoreFreeSub GitHub Issues">https://github.com/CAPiedade/corefreesub/issues</URL>.
 #! 
@@ -179,7 +179,7 @@ DeclareOperation( "FaithfulTransitivePermutationRepresentations", [IsGroup]);
 #! @Returns an isomorphism (or a list of isomorphisms)
 #! @Description
 #! For a finite group <A>G</A>, <A>MinimalFaithfulTransitivePermutationRepresentation</A> returns an isomorphism of <A>G</A> into the symmetric group of minimal degree acting transitively on its domain. 
-#! If <A>all_minimal_ftpr</A> is set as <A>true</A>, then it returns a list of all isomorphisms <A>G</A> into the symmetric group of minimal degree.
+#! If <A>all_minimal_ftpr</A> is set as <A>true</A>, then it returns a list of all isomorphisms of <A>G</A> into the symmetric group of minimal degree.
 #! @BeginExampleSession
 #! gap> sp := SymplecticGroup(4,2);;
 #! gap> min_ftpr := MinimalFaithfulTransitivePermutationRepresentation(sp);
@@ -213,7 +213,7 @@ DeclareGlobalFunction( "MinimalFaithfulTransitivePermutationDegree" );
 #! @Returns an isomorphism (or a list of isomorphisms)
 #! @Description
 #! For a finite group <A>G</A>, <A>FaithfulTransitivePermutationRepresentationsOfDegree</A> returns one isomorphism of <A>G</A> into the symmetric group of degree <A>d</A> acting transitively on its domain. 
-#! If <A>all_ftpr_of_given_degree</A> is set as <A>true</A>, then it returns a list of all isomorphisms <A>G</A> into the symmetric group of degree <A>d</A>, up to conjugacy equivalence.
+#! If <A>all_ftpr_of_given_degree</A> is set as <A>true</A>, then it returns a list of all isomorphisms of <A>G</A> into the symmetric group of degree <A>d</A>, up to conjugacy equivalence.
 #! @BeginExampleSession
 #! gap> sp := SymplecticGroup(4,2);;
 #! gap> FaithfulTransitivePermutationRepresentationsOfDegree(sp,10);
