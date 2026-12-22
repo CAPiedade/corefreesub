@@ -18,7 +18,7 @@ Persons := [
   rec(
     FirstNames := "Claudio Alexandre",
     LastName := "Piedade",
-    WWWHome := "https://www.fc.up.pt/pessoas/claudio.piedade/",
+    WWWHome := "https://cmup.pt/user/2247",
     Email := "claudio.piedade@fc.up.pt",
     IsAuthor := true,
     IsMaintainer := true,
